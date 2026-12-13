@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Запросить расчёт · Контур балкона</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="shell header">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Контур балкона</a>
+    <nav aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="examples.html">Примеры</a>
+    </nav>
+    <a class="header-cta" href="request.html" aria-current="page">Запросить расчёт</a>
+  </header>
+  <main id="top">
+    <section class="shell section request" aria-labelledby="request-title">
+      <div><h1 id="request-title">Расчёт работ</h1><p>Выберите работы и укажите, где находится балкон.</p></div>
+      <form id="demo-form">
+        <fieldset>
+          <legend>Состав работ</legend>
+          <div class="choices">
+            <label><input type="checkbox" name="work" id="glazing" value="Остекление"> Остекление</label>
+            <label><input type="checkbox" name="work" id="insulation" value="Утепление"> Утепление</label>
+            <label><input type="checkbox" name="work" id="finish" value="Отделка"> Отделка</label>
+          </div>
+        </fieldset>
+        <label for="area">Где находится балкон?</label>
+        <select id="area" name="area" required>
+          <option value="">Выберите город или область</option>
+          <option>Москва</option>
+          <option>Московская область</option>
+        </select>
+        <p class="form-note">Демо-форма. Показывает состав заявки на экране.</p>
+        <button class="button" type="submit">Посмотреть заявку</button>
+        <p class="result" role="status" id="result" hidden></p>
+      </form>
+    </section>
+  </main>
+  <footer class="shell footer"><a href="index.html">Контур балкона</a><span>Демонстрационная концепция</span></footer>
+</body>
+</html>
+
